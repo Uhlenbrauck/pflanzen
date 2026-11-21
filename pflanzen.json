@@ -3376,5 +3376,337 @@
       }
     ],
     "angelegt": "2026-11-12"
+  },
+  {
+    "id": 69,
+    "status": "besitz",
+    "name": "Miniorchidee (Tausendfüßer)",
+    "botanisch": "Schoenorchis scolopendria",
+    "etikett": "#69 S. scolop.",
+    "herkunft": "Schwerter Orchideenhandel",
+    "kaufdatum": "19.11.2026",
+    "standort": "Kallax-Terrarium",
+    "tags": [
+      "Orchideen",
+      "Miniorchideen",
+      "Terrarium"
+    ],
+    "shop_link": "",
+    "preis": "19,95 € (laut Etikettcode 01150/01995, vermutlich)",
+    "foto": "fotos/69.jpg",
+    "notizen": "Am 19.11.2026 beim Schwerter Orchideenhandel gekauft, aufgebunden auf eine gelochte Kunststoffplatte mit Moospolster (das untere Moos ist abgestorben). Art erst 2012 beschrieben (Averyanov), Sektion Pumila wie #40 und #55. Name nach dem tausendfüßerartigen Wuchs: unverzweigter Trieb liegt flach an der Rinde, zweizeilige, dicke, sukkulente Blätter, grün bis purpurviolett. Heimat Vietnam, in immergrünem Primärwald auf Karst-Kalkrücken in 300–1100 m Höhe (orchidspecies.com). Winzige Blüten (3–4 mm) im späten Frühjahr bis Frühsommer.",
+    "pflege": {
+      "licht": "Halbschatten, hell indirekt (orchidspecies.com: „part shade“, Orchidable: „moderate“). Das Händleretikett nennt „hell und sonnig, im Sommer leicht schattiert“ – im Terrarium obere bis mittlere Höhe, keine direkte Sonne.",
+      "temperatur": "Gemäßigt bis warm: Orchidable „intermediate–warm“; Händleretikett 16–22 °C. Richtwert 18–26 °C mit etwas kühleren Nächten.",
+      "feuchte": "70–90 % (abgeleitet, keine geprüfte Zahl für diese Art): Kalkberg-Regenwald; Händler und Orchids Limited empfehlen sie ausdrücklich fürs Terrarium. Zum Vergleich Araflora für S. micrantha tagsüber 60–90 %, nachts 70–90 %. Gute Luftbewegung, damit sie zwischendurch abtrocknet.",
+      "wasser": "Täglich gut mit weichem Wasser sprühen (Händleretikett, Orchidable); Orchidable zusätzlich einmal pro Woche die ganze Pflanze einige Minuten tauchen. Zwischen den Wassergaben antrocknen lassen.",
+      "substrat": "Aufgebunden lassen. Die Kunststoffplatte kann später gegen Kork oder Rinde getauscht werden; abgestorbenes Moos vorsichtig entfernen.",
+      "duengen": "Mai bis September mit dem Sprühwasser, höchstens 0,5 g Orchideendünger pro Liter (Händleretikett).",
+      "besonderheiten": "Sehr klein und langsam; der flach anliegende Trieb soll Halt an der Unterlage finden. Wenig veröffentlichte Kulturerfahrung – Entwicklung beobachten."
+    },
+    "giessen": {
+      "wasser": "weich",
+      "stufe": "tauchen",
+      "methode": "sprühen (aufgebunden), wöchentlich tauchen",
+      "kurz": "Täglich sprühen, 1× pro Woche kurz tauchen.",
+      "winter": "Unverändert, ohne Dünger."
+    },
+    "quellen": [
+      {
+        "titel": "Internet Orchid Species Photo Encyclopedia – Schoenorchis scolopendria",
+        "url": "https://orchidspecies.com/schoenscolopendria.htm"
+      },
+      {
+        "titel": "Orchidable – Schoenorchis scolopendria",
+        "url": "https://orchidable.ch/product/schoenorchis-scolopendria"
+      },
+      {
+        "titel": "Orchids Limited – Schoenorchis scolopendria",
+        "url": "https://www.orchidweb.com/p/schoenorchis-scolopendria"
+      },
+      {
+        "titel": "Araflora – Schoenorchis micrantha (Vergleich)",
+        "url": "https://www.araflora.com/product/orchid-schoenorchis-micrantha/"
+      }
+    ],
+    "angelegt": "2026-11-21",
+    "weitere_fotos": [
+      "fotos/kallax-terrarium.jpg"
+    ]
+  },
+  {
+    "id": 70,
+    "status": "besitz",
+    "name": "Juwelorchidee (Silbernetz)",
+    "botanisch": "Goodyera hispida",
+    "etikett": "#70 Goodyera",
+    "herkunft": "Schwerter Orchideenhandel",
+    "kaufdatum": "19.11.2026",
+    "standort": "Kallax-Terrarium",
+    "tags": [
+      "Orchideen",
+      "Juwelorchideen",
+      "Terrarium"
+    ],
+    "shop_link": "",
+    "preis": "12,95 € (laut Etikettcode 00700/01295, vermutlich)",
+    "foto": "fotos/70.jpg",
+    "notizen": "Am 19.11.2026 beim Schwerter Orchideenhandel gekauft, mit abblühendem Blütenstand. Hellgrüne Blätter mit weißem bis silbernem Adernetz. Heimat Assam, Osthimalaya, Bhutan, Thailand, Malaysia und Vietnam; wächst am Boden, auf Felsen oder in Felsspalten in immergrünem Wald in 150–2200 m Höhe, in tiefem Schatten und hoher Luftfeuchte (orchidspecies.com). Raingreen Tropicals beschreibt Vorkommen an nassen Böschungen mit Sphagnum und stuft sie als Pflanze für erfahrene Halter ein. Nach der Blüte stirbt der blühende Trieb bei Juwelorchideen oft ab; neue Triebe kommen aus der Basis.",
+    "pflege": {
+      "licht": "Schattig, wenig bis mittleres indirektes Licht (orchidspecies.com: „full shade“). Bei viel Licht (über ca. 10.000 Lux) färbt sie sich braun bis rotbraun, bei wenig Licht metallisch blaugrün (Raingreen Tropicals).",
+      "temperatur": "Gemäßigt: Händleretikett 14–22 °C; orchidspecies.com „cool to hot“. Richtwert 16–25 °C, Dauerwerte über 28 °C meiden.",
+      "feuchte": "70–90 %: Raingreen Tropicals nennt für Juwelorchideen unter 50 % zu niedrig, 70 % und mehr besser; Naturstandort mit sehr hoher Luftfeuchte. Terrarium mit Luftbewegung.",
+      "wasser": "Gleichmäßig feucht, nie nass: Wurzeln feucht, aber nicht nass (speciesorchids.com). Händleretikett: einmal pro Woche gut gießen oder tauchen. Weiches Wasser.",
+      "substrat": "Gut durchlässig und feuchthaltend: feine Rinde, Perlite, Sphagnum (wie geliefert). Rhizom auf der Oberfläche, nicht vergraben.",
+      "duengen": "Schwach, im Wachstum etwa monatlich stark verdünnter Orchideendünger.",
+      "besonderheiten": "Abgeblühten Blütenstand erst entfernen, wenn er eingetrocknet ist. Empfindlich gegen Fäulnis bei stehender Luft."
+    },
+    "giessen": {
+      "wasser": "weich",
+      "stufe": "feucht",
+      "methode": "von oben aufs Substrat",
+      "kurz": "Gleichmäßig feucht, nie nass.",
+      "winter": "Etwas sparsamer."
+    },
+    "quellen": [
+      {
+        "titel": "Internet Orchid Species Photo Encyclopedia – Goodyera hispida",
+        "url": "https://orchidspecies.com/goodhispida.htm"
+      },
+      {
+        "titel": "Raingreen Tropicals – Culture of Goodyera",
+        "url": "https://raingreentropicals.com/culture-goodyera.htm"
+      },
+      {
+        "titel": "Raingreen Tropicals – Culture of Jewel Orchids",
+        "url": "https://raingreentropicals.com/culture-jewel.htm"
+      },
+      {
+        "titel": "Species Orchids (Burleigh Park) – Goodyera hispida",
+        "url": "https://www.speciesorchids.com/goodyeraHispida_article.html"
+      }
+    ],
+    "angelegt": "2026-11-21",
+    "weitere_fotos": [
+      "fotos/kallax-terrarium.jpg"
+    ]
+  },
+  {
+    "id": 71,
+    "status": "besitz",
+    "name": "Juwelorchidee (Koshun)",
+    "botanisch": "Anoectochilus koshunensis",
+    "etikett": "#71 A. koshun.",
+    "herkunft": "Schwerter Orchideenhandel",
+    "kaufdatum": "19.11.2026",
+    "standort": "Kallax-Terrarium",
+    "tags": [
+      "Orchideen",
+      "Juwelorchideen",
+      "Terrarium"
+    ],
+    "shop_link": "",
+    "preis": "vermutlich 12,95 € (Etikettcode unscharf)",
+    "foto": "fotos/71.jpg",
+    "notizen": "Am 19.11.2026 beim Schwerter Orchideenhandel gekauft, in Sphagnum getopft. Dunkelgrüne, rundliche Blätter mit goldenem Adernetz und gewelltem Rand, rötlicher Stängel. Benannt nach Kōshun, dem alten Namen von Hengchun in Südtaiwan; Synonym Odontochilus koshunensis. Heimat Taiwan und Iriomote (Ryukyu-Inseln), in immergrünem Laubwald in 700–2000 m Höhe (orchidspecies.com, POWO). Kompakt und langsam wachsend; Blüten weiß bis cremefarben, in der Natur im Spätsommer/Herbst (Orchids-Shop).",
+    "pflege": {
+      "licht": "Gedämpftes, indirektes Licht, keine direkte Sonne – das Händleretikett („hell und sonnig“) ist für Juwelorchideen zu viel. Orchids-Shop: wenig bis mittleres indirektes Licht.",
+      "temperatur": "Tags 18–24 °C, nachts 15–19 °C; dauerhaft über 27 °C und unter 13–15 °C meiden (Orchids-Shop). Nicht frosthart, keine kalte Zugluft.",
+      "feuchte": "65–80 % (Orchids-Shop), nur zusammen mit guter Belüftung. In geschlossenen Behältern drohen Schimmel und Fäulnis.",
+      "wasser": "Gleichmäßig leicht feucht, nie nass; nachgießen, sobald die obere Schicht leicht antrocknet. Weiches Wasser in Zimmertemperatur. Im kühleren Winter etwas trockener (Orchids-Shop).",
+      "substrat": "Fein, humos und luftig, leicht sauer: feine Rinde, Kokosfaser, Perlite oder Bims, etwas Sphagnum (Orchids-Shop). Derzeit in reinem Sphagnum – beim nächsten Umtopfen lockerer mischen.",
+      "duengen": "Im Wachstum alle 3–4 Wochen Orchideendünger in etwa einem Viertel der Dosis; regelmäßig mit klarem Wasser durchspülen. Erst düngen, wenn neues Wachstum sichtbar ist (Orchids-Shop).",
+      "besonderheiten": "Wurzeln brauchen nach dem Transport einige Monate zur Erholung. Kühler wachsend als A. roxburghii (#38, #39)."
+    },
+    "giessen": {
+      "wasser": "weich",
+      "stufe": "feucht",
+      "methode": "von oben aufs Substrat",
+      "kurz": "Leicht feucht, nie nass; nachgießen, wenn die Oberfläche antrocknet.",
+      "winter": "Etwas trockener."
+    },
+    "quellen": [
+      {
+        "titel": "Orchids-Shop – Anoectochilus koshunensis",
+        "url": "https://orchids-shop.com/products/anoectochilus-koshunensis"
+      },
+      {
+        "titel": "Internet Orchid Species Photo Encyclopedia – Anoectochilus koshunensis",
+        "url": "https://orchidspecies.com/anokoshunenses.htm"
+      },
+      {
+        "titel": "Plants of the World Online – Anoectochilus koshunensis",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:616592-1"
+      }
+    ],
+    "angelegt": "2026-11-21",
+    "weitere_fotos": [
+      "fotos/kallax-terrarium.jpg"
+    ]
+  },
+  {
+    "id": 72,
+    "status": "besitz",
+    "name": "Silberne Juwelorchidee",
+    "botanisch": "Aspidogyne argentea",
+    "etikett": "#72 Aspidogyne",
+    "herkunft": "Schwerter Orchideenhandel",
+    "kaufdatum": "19.11.2026",
+    "standort": "Kallax-Terrarium",
+    "tags": [
+      "Orchideen",
+      "Juwelorchideen",
+      "Terrarium"
+    ],
+    "shop_link": "",
+    "preis": "vermutlich 12,95 € (Etikettcode unscharf)",
+    "foto": "fotos/72.jpg",
+    "notizen": "Am 19.11.2026 beim Schwerter Orchideenhandel gekauft. Spitze, silbrig überzogene Blätter mit grünem Rand und Netzzeichnung; beim Kauf hängend und mit etwas eingerollten Blättern. Südamerikanische Juwelorchidee (Typusart der Gattung), Synonyme u. a. Physurus pictus, Anoectochilus argenteus, Erythrodes picta. Heimat Ost-Brasilien (Atlantischer Regenwald, Cerrado), Paraguay und Argentinien, im Waldboden in 0–500 m Höhe (EOL, EPPO, orchid.guru). CITES Anhang II.",
+    "pflege": {
+      "licht": "Hell indirekt bis halbschattig, keine direkte Sonne; verträgt auch wenig Licht, wächst dann langsamer (GrowTropicals).",
+      "temperatur": "Ideal 18–24 °C, nicht unter 15 °C, keine kalte Zugluft (GrowTropicals); orchid.guru nennt 16–30 °C. Händleretikett 14–22 °C.",
+      "feuchte": "70–90 % (GrowTropicals) – gut fürs Terrarium.",
+      "wasser": "Gleichmäßig feucht, nicht nass; gießen, wenn die oberen 1–2 cm antrocknen, gute Drainage (GrowTropicals). Händleretikett: alle 7 Tage gut gießen oder tauchen, keine Staunässe. Weiches Wasser.",
+      "substrat": "Locker und durchlässig: feine Rinde, Perlite, etwas Sphagnum (wie geliefert).",
+      "duengen": "Mai bis September bei jedem zweiten Gießen schwach (Händleretikett).",
+      "besonderheiten": "Hängende, eingerollte Blätter beim Kauf deuten auf Transportstress oder Wassermangel – im Terrarium bei hoher Luftfeuchte erholen lassen und beobachten."
+    },
+    "giessen": {
+      "wasser": "weich",
+      "stufe": "feucht",
+      "methode": "von oben aufs Substrat",
+      "kurz": "Gießen, wenn die obersten 1–2 cm antrocknen; nie nass.",
+      "winter": "Etwas sparsamer, nicht unter 15 °C."
+    },
+    "quellen": [
+      {
+        "titel": "GrowTropicals – Aspidogyne argentea",
+        "url": "https://growtropicals.com/collections/all-plants/products/aspidogyne-argentea"
+      },
+      {
+        "titel": "orchid.guru – Aspidogyne argentea",
+        "url": "https://orchid.guru/content/orchids/a/aspidogyne/argentea"
+      },
+      {
+        "titel": "EOL – Aspidogyne argentea",
+        "url": "https://media.eol.org/pages/1132115"
+      },
+      {
+        "titel": "World Flora Online – Aspidogyne argentea (Synonyme)",
+        "url": "https://list.worldfloraonline.org/wfo-0000273108"
+      }
+    ],
+    "angelegt": "2026-11-21",
+    "weitere_fotos": [
+      "fotos/kallax-terrarium.jpg"
+    ]
+  },
+  {
+    "id": 73,
+    "status": "besitz",
+    "name": "Oktopus-Orchidee",
+    "botanisch": "Prosthechea cochleata",
+    "etikett": "#73 Prosthechea",
+    "herkunft": "Schwerter Orchideenhandel",
+    "kaufdatum": "19.11.2026",
+    "standort": "",
+    "tags": [
+      "Orchideen"
+    ],
+    "shop_link": "",
+    "preis": "9,95 € (laut Etikettcode 00500/00995, vermutlich)",
+    "foto": "fotos/73.jpg",
+    "notizen": "Am 19.11.2026 beim Schwerter Orchideenhandel gekauft, Etikett „Encyclia cochleata“ (alter Name; seit 1997 Prosthechea, weitere Synonyme Epidendrum cochleatum, Anacheilium cochleatum). Standort noch offen. Birnenförmige Pseudobulben mit lanzettlichen Blättern, wird bis etwa 45 cm hoch. Blüten mit hängenden, bandartigen grünlichen Petalen und einer muschelförmigen, dunkelvioletten Lippe oben – daher Oktopus- oder Muschelorchidee; blüht über Monate nacheinander (RHS). Heimat Mexiko, Mittelamerika, Karibik, nördliches Südamerika und Florida; Nationalblume von Belize. Ein Händler stuft sie als Anfängerart ein; RHS hat ihr den AGM-Preis verliehen.",
+    "pflege": {
+      "licht": "Halbschatten, hell indirekt (RHS, BYU); Ost- oder Westfenster, im Sommer leicht schattieren. Braucht mehr Licht als die Juwelorchideen.",
+      "temperatur": "Gemäßigt (intermediate): Händleretikett 16–22 °C; die AOS beschreibt Erfolg bei etwa 15–21 °C. Kein Frost.",
+      "feuchte": "40–70 %: Die AOS nennt 40–62 % Zimmerluft als ausreichend; mehr ist willkommen, aber mit Luftbewegung. Kein Terrarium nötig.",
+      "wasser": "Wie eine Cattleya: durchdringend gießen oder tauchen, dann antrocknen lassen; keine Staunässe (Händleretikett: alle 7 Tage). BYU: im Frühjahr/Sommer eher sparsam, im Winter trockener halten.",
+      "substrat": "Mittelgrobe Orchideenrinde, gut durchlässig (BYU), wie geliefert.",
+      "duengen": "Mai bis September bei jedem zweiten Gießen (Händleretikett); BYU: bei jedem 3.–4. Gießen.",
+      "besonderheiten": "Die Pseudobulben müssen prall bleiben – schrumpelige Bulben zeigen Wassermangel. Blütenhüllen nach der Blüte nicht abschneiden, aus ihnen kommen oft weitere Blüten."
+    },
+    "giessen": {
+      "wasser": "leitung",
+      "stufe": "antrocknen",
+      "methode": "tauchen oder durchdringend gießen",
+      "kurz": "Wöchentlich durchdringend, dann antrocknen lassen.",
+      "winter": "Trockener, nur alle 10–14 Tage."
+    },
+    "quellen": [
+      {
+        "titel": "RHS – Prosthechea cochleata",
+        "url": "https://www.rhs.org.uk/plants/272677/wd/details"
+      },
+      {
+        "titel": "American Orchid Society – Encyclia lancifolia, now Prosthechea cochleata",
+        "url": "https://www.aos.org/orchids/orchid-basics/orchid-question-and-answer/encyclia-lancifolia-now-prosthechea-cochleata-var.-cochleata"
+      },
+      {
+        "titel": "BYU Greenhouse – Clamshell Orchids",
+        "url": "https://pws.byu.edu/greenhouse/clamshell-orchid"
+      },
+      {
+        "titel": "Araflora – Prosthechea cochleata",
+        "url": "https://www.araflora.com/product/orchid-prosthechea-cochleata-epidendrum-cochleatum/"
+      }
+    ],
+    "angelegt": "2026-11-21"
+  },
+  {
+    "id": 74,
+    "status": "wunsch",
+    "name": "Tillandsie (Honduras)",
+    "botanisch": "Tillandsia subteres",
+    "etikett": "",
+    "herkunft": "Orchideen Holm",
+    "kaufdatum": "",
+    "standort": "",
+    "tags": [
+      "Tillandsien"
+    ],
+    "shop_link": "https://orchideen-holm.de/product/tillandsia-subteres/",
+    "preis": "39,90 € (erwachsene Pflanze, Teilstück; am 21.11.2026 noch 1 Stück)",
+    "foto": "",
+    "notizen": "Große, aufrechte, trichterförmige Art mit steifen, rötlichen Blättern, wird über 75 cm hoch. Blütenstand aus langen, aufrechten, rosa, stielrunden Ästen; in Kultur Blüte meist Mai bis Juni (Orchideen Holm). Endemisch in Honduras: nur in wenigen abgelegenen Schluchten Zentral-Honduras, auf Felsbändern in 800–1000 m Höhe; erstbeschrieben 1993 von H. Luther (Tropiflora, Orchideen Holm, POWO). Orchideen Holm ordnet sie Kulturtyp 3 (grün-graue Tillandsien) zu.",
+    "pflege": {
+      "licht": "Hell ohne dauernde direkte Sonne; gelegentliche volle Sonne wird vertragen (Orchideen Holm, Kulturtyp 3).",
+      "temperatur": "Zimmertemperatur; bei Dauernässe unter 10 °C Fäulnis (Orchideen Holm). Gut abgetrocknet verträgt sie es kurzzeitig kühler.",
+      "feuchte": "40–60 % (Richtwert, keine geprüfte Quelle nennt eine Zahl): Felsstandort, wächst trockener als die grünen Regenwald-Tillandsien. Nach jedem Wässern muss sie innerhalb weniger Stunden abtrocknen.",
+      "wasser": "Warme, trockene Zimmerluft: etwa alle zwei Tage besprühen; kühl oder feucht: 1–2× pro Woche. Kalkarmes Wasser (Regen-, destilliertes oder Osmosewasser); kein Wasser in den Rosetten stehen lassen (Orchideen Holm).",
+      "substrat": "In der Natur terrestrisch/auf Fels; in Kultur wurzelnackt, aufgebunden oder in sehr durchlässigem Substrat (Illawarra Bromeliad Society, Tropiflora).",
+      "duengen": "Mitte März bis Mitte Oktober etwa alle 14 Tage salzarmer Tillandsien- oder Orchideendünger im Sprühwasser; Winter gar nicht oder höchstens alle 6 Wochen (Orchideen Holm).",
+      "besonderheiten": "Durch ihre Größe eher Einzelpflanze für einen hellen Platz als für ein Terrarium."
+    },
+    "giessen": {
+      "wasser": "weich",
+      "stufe": "tauchen",
+      "methode": "sprühen",
+      "kurz": "Je nach Luft alle 2 Tage bis 2× pro Woche sprühen, rasch abtrocknen lassen.",
+      "winter": "Seltener, nach Luftfeuchte."
+    },
+    "quellen": [
+      {
+        "titel": "Orchideen Holm – Tillandsia subteres",
+        "url": "https://orchideen-holm.de/product/tillandsia-subteres/"
+      },
+      {
+        "titel": "Orchideen Holm – Pflege (Kulturtyp 3)",
+        "url": "https://orchideen-holm.de/pflege/"
+      },
+      {
+        "titel": "Tropiflora – Tillandsia subteres",
+        "url": "https://tropiflora.com/products/tillandsia-subteres"
+      },
+      {
+        "titel": "Illawarra Bromeliad Society – Club News 07/11",
+        "url": "http://www.bromeliad.org.au/news/Ill0711.htm"
+      },
+      {
+        "titel": "Plants of the World Online – Tillandsia subteres",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:301825-2"
+      }
+    ],
+    "angelegt": "2026-11-21"
   }
 ]

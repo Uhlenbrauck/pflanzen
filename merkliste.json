@@ -46,11 +46,33 @@
   {
     "id": 5,
     "kategorie": "Zubehör",
-    "titel": "Aquael Ultra Heater 25 W (Heizstab)",
+    "titel": "Aquael Ultra Heater (Heizstab, Exo Terra Pro Paludarium)",
     "link": "https://aquasabi.com/Aquael-Ultra-Heater",
     "datum": "",
-    "preis": "ca. 23–34 €",
-    "notiz": "Kompakter, vollelektronischer Regelheizer im Kunststoffgehäuse (keine Verbrennungsgefahr für Garnelen), Smart Heating System, für Becken ca. 10–25 l. Variante Day & Night (25 W, Höhe 16,3 cm, Regelgenauigkeit ±0,25 °C) mit Tag-/Nachtabsenkung ist ähnlich teuer. Höhe beachten: zu hoch für das 12-cm-Nano-Aquascape. Zielbecken noch offen.",
+    "preis": "ca. 23–34 € (25 W)",
+    "notiz": "Für den Wasserteil des Exo Terra Pro Paludariums 60 × 45 × 90 cm (Merkliste #6). Kompakter, vollelektronischer Regelheizer im Kunststoffgehäuse (keine Verbrennungsgefahr für Garnelen), Smart Heating System. Leistung nach Wassermenge wählen: 25 W für ca. 10–25 l, 50 W für größere Wasserteile (60 × 45 cm Grundfläche bei 20 cm Wasserstand ≈ 54 l abzüglich Landteil). Variante Day & Night mit Tag-/Nachtabsenkung (25 W: Höhe 16,3 cm, ±0,25 °C) ist ähnlich teuer. Mindestwasserstand für die Bauhöhe beachten.",
+    "erledigt": false,
+    "angelegt": "2026-11-29"
+  },
+  {
+    "id": 6,
+    "kategorie": "Zubehör",
+    "titel": "Exo Terra Pro Paludarium Medium X-Tall 60 × 45 × 90 cm",
+    "link": "https://www.hornbach.de/p/terrarium-paludarium-exo-terra-ex-pro-paludarium-medium-x-tall-60-x-45-x-90-cm-mit-bodenablauf-fuer-kleine-wasserschildkroeten-amphibien-wirbellose-ohne-dekoration-bodengrund-und-technik/12503773/",
+    "datum": "",
+    "preis": "ca. 299 €",
+    "notiz": "Glasterrarium (6 mm Glas) mit Bodenablauf für Wasserwechsel, ohne Deko, Bodengrund und Technik. Geplant als Paludarium mit garnelentauglichem Wasserteil. Dazu Aquael-Heizstab (#5) und Beregnung Jungle Rain Midi (#7). Abdeckung/Beleuchtung (Compact Top) separat; Rückwand evtl. selbst gebaut.",
+    "erledigt": false,
+    "angelegt": "2026-11-29"
+  },
+  {
+    "id": 7,
+    "kategorie": "Zubehör",
+    "titel": "Beregnungsanlage Jungle Rain Midi (Jungle Leaves)",
+    "link": "https://www.jungle-leaves.de/products/jungle-rain-membranpumpen-fuer-regenanlagen",
+    "datum": "",
+    "preis": "64,99 € (Pumpe) + Düsen je 12,99 €",
+    "notiz": "Für das Exo Terra Pro Paludarium (#6). Membranpumpe 8 bar, 25 W, versorgt bis zu 8 Nebeldüsen; Schlauchanschluss 1/4\" (ca. 6,3 mm), 6/4-mm-Schläuche passen auch. Nur die Pumpe, kein Komplettset: Düsen Jungle Rain Mius (360°, 150 ml/min bei 8 bar, je 12,99 €), Druckschlauch, Verbinder, Vorratsbehälter und Steuerung separat. Jungle Leaves empfiehlt ab Midi den digitalen Sekundentimer (14,99 €); alternativ über Jungle Monitor/Tuya-Steckdose. Magnethalter für Düsen an Glas bis 8 mm erhältlich. Am 29.11.2026 bei Jungle Leaves nicht vorrätig.",
     "erledigt": false,
     "angelegt": "2026-11-29"
   }

@@ -42,5 +42,16 @@
     "notiz": "Stifttester 0–9999 µS/cm, Auflösung 1 µS/cm, ±2 %, automatische Temperaturkompensation, Anzeige auch als TDS; mit Etui und Batterien. Am 27.10.2026 lieferbar. Zum Prüfen des weichen Gießwassers für Karnivoren, Tillandsien und die Selaginella (Jungle Leaves nennt dafür etwa 20–100 µS/cm) sowie zum Kontrollieren der Düngerlösung.",
     "erledigt": false,
     "angelegt": "2026-10-27"
+  },
+  {
+    "id": 5,
+    "kategorie": "Zubehör",
+    "titel": "Aquael Ultra Heater 25 W (Heizstab)",
+    "link": "https://aquasabi.com/Aquael-Ultra-Heater",
+    "datum": "",
+    "preis": "ca. 23–34 €",
+    "notiz": "Kompakter, vollelektronischer Regelheizer im Kunststoffgehäuse (keine Verbrennungsgefahr für Garnelen), Smart Heating System, für Becken ca. 10–25 l. Variante Day & Night (25 W, Höhe 16,3 cm, Regelgenauigkeit ±0,25 °C) mit Tag-/Nachtabsenkung ist ähnlich teuer. Höhe beachten: zu hoch für das 12-cm-Nano-Aquascape. Zielbecken noch offen.",
+    "erledigt": false,
+    "angelegt": "2026-11-29"
   }
 ]

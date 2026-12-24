@@ -3708,5 +3708,78 @@
       }
     ],
     "angelegt": "2026-11-21"
+  },
+  {
+    "id": 75,
+    "status": "wunsch",
+    "name": "Frauenhaarmoos",
+    "botanisch": "Polytrichum commune",
+    "etikett": "",
+    "herkunft": "Stauden Stade",
+    "kaufdatum": "",
+    "standort": "",
+    "tags": [
+      "Moose",
+      "Winterhart"
+    ],
+    "shop_link": "https://www.stauden-stade.de/shop-einzelartikel.cfm?id=4242",
+    "preis": "3,55 € + 8,95 € Versand (Stauden Stade, Stand 24.12.2026; Lieferbarkeit und Topfgröße nicht geprüft)",
+    "foto": "",
+    "notizen": "Auch Goldenes Frauenhaar, Widertonmoos oder Großes Haarmützenmoos; Moos des Jahres 2010. Eines der größten heimischen Moose: Triebe meist 5–10 cm, an nassen Stellen bis etwa 40 cm, mit sternförmig abstehenden, nadelartigen Blättchen. Wächst auf feuchten bis nassen, sauren Böden in Wäldern, Feuchtwiesen und Mooren (NABU, Bochumer Botanischer Verein).\n\nUnter „Frauenhaarmoos“ wird auch das kleinere Wald-Frauenhaar (Polytrichum formosum, bis etwa 15 cm) verkauft; es verträgt trockenere Stellen und ist fürs Terrarium die handlichere Art.\n\nBezugsquellen (Stand 24.12.2026): Stauden Stade (P. commune, 3,55 €). Tims Terraristik: Set mit 5 Moosen, darunter P. formosum, 8,99 €, derzeit ausverkauft. Vosse Rare Plants (Niederlande): P. commune 6,38 €, zuletzt im September 2026 geprüft und da ausverkauft; führt auch P. formosum. Araflora (Niederlande): P. formosum, derzeit ausverkauft.",
+    "pflege": {
+      "licht": "Sonnig bis halbschattig im Freien (Gartenteich-Ratgeber); im Terrarium mittleres bis helles, indirektes Licht (Terrarium Tribe).",
+      "temperatur": "10–25 °C; verträgt kurzzeitig bis 35 °C und Frost (Terrarium Tribe). Winterhart.",
+      "feuchte": "50–80 %, auch im geschlossenen Terrarium (Terrarium Tribe).",
+      "wasser": "Gleichmäßig feucht halten, mit weichem, kalkfreiem Wasser. Nimmt Wasser auch von unten über die Stängel auf; bei Trockenheit legen sich die Blättchen an.",
+      "substrat": "Sauer, kalkfrei und wasserhaltend (Gartenteich-Ratgeber, Terrarium Tribe).",
+      "duengen": "Nicht düngen (Richtwert, keine geprüfte Quelle); Nährstoffeintrag schadet den natürlichen Beständen (Bochumer Botanischer Verein).",
+      "besonderheiten": "Wird für kleine Becken schnell zu hoch. Ware aus dem Freien kann Kleintiere wie Asseln und Springschwänze mitbringen."
+    },
+    "giessen": {
+      "wasser": "weich",
+      "stufe": "feucht",
+      "methode": "von oben",
+      "kurz": "Gleichmäßig feucht halten, kalkfreies Wasser.",
+      "winter": "Kühl weniger gießen, aber nicht austrocknen lassen."
+    },
+    "quellen": [
+      {
+        "titel": "Stauden Stade – Polytrichum commune",
+        "url": "https://www.stauden-stade.de/shop-einzelartikel.cfm?id=4242"
+      },
+      {
+        "titel": "NABU – Das Goldene Frauenhaar ist Moos des Jahres 2010",
+        "url": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/ein-sanftes-ruhekissen"
+      },
+      {
+        "titel": "Bochumer Botanischer Verein – Pflanzenporträt Polytrichum",
+        "url": "https://botanik-bochum.de/jahrbuch/Pflanzenportraet_Polytrichum.pdf"
+      },
+      {
+        "titel": "Terrarium Tribe – Haircap Moss Care Guide",
+        "url": "https://terrariumtribe.com/terrarium-plants/haircap-moss-polytrichum-commune/"
+      },
+      {
+        "titel": "Gartenteich-Ratgeber – Widertonmoos",
+        "url": "https://www.gartenteich-ratgeber.com/pflanzen/teichumfeld/moorpflanzen/widertonmoos/"
+      },
+      {
+        "titel": "Wikipedia – Polytrichum commune",
+        "url": "https://en.wikipedia.org/wiki/Polytrichum_commune"
+      },
+      {
+        "titel": "Tims Terraristik – Moos 5 Sorten",
+        "url": "https://tims-terraristik.de/products/moos-5-sorten-25-35cm"
+      },
+      {
+        "titel": "Vosse Rare Plants – Terrarienmoose",
+        "url": "https://vosserareplants.com/product-category/plants/terrarium-mos-en/?lang=en"
+      },
+      {
+        "titel": "Araflora – Polytrichum formosum",
+        "url": "https://www.araflora.com/product/star-moss-polytrichum-formosum/"
+      }
+    ],
+    "angelegt": "2026-12-24"
   }
 ]

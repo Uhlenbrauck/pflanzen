@@ -3781,5 +3781,75 @@
       }
     ],
     "angelegt": "2026-12-24"
+  },
+  {
+    "id": 76,
+    "status": "wunsch",
+    "name": "Miniorchidee (Schachbrettblatt)",
+    "botanisch": "Lepanthes calodictyon",
+    "etikett": "",
+    "herkunft": "Jungle Leaves",
+    "kaufdatum": "",
+    "standort": "",
+    "tags": [
+      "Orchideen",
+      "Miniorchideen",
+      "Terrarium"
+    ],
+    "shop_link": "https://www.jungle-leaves.de/products/lepanthes-calodictyon",
+    "preis": "34,99 € (Jungle Leaves, am 30.12.2026 ausverkauft)",
+    "foto": "",
+    "notizen": "Winzige Aufsitzerorchidee, vor allem wegen der Blätter beliebt: rundlich, 1,5–2,5 cm lang, hellgrün mit braunem Netzmuster. Triebe 2–5 cm. Die wenige Millimeter großen, orangeroten Blüten öffnen sich nacheinander, zu jeder Jahreszeit (Monaco Nature Encyclopedia, orchidspecies.com). Heimat West-Kolumbien und West-Ecuador, nasse Bergwälder in 450–1500 m Höhe (POWO, orchidspecies.com). CITES Anhang II.\n\nBezugsquellen (Stand 30.12.2026): Die Schwerter Orchideenzucht führt sie im Onlineshop nicht; einzige Lepanthes dort ist L. mariposa (29,95 €). Jungle Leaves: 34,99 €, fast blühfähig im 6-cm-Topf, ausverkauft. Hennis Orchideen: ausverkauft. Ecuagenera Europe: nur in vitro, 4 Jungpflanzen für 39,50 € + 7,90 € Versand; müssen erst aus der Flasche an normale Luft gewöhnt werden.",
+    "pflege": {
+      "licht": "Hell, aber keine direkte Sonne (Monaco Nature Encyclopedia); Travaldo nennt 15.000–23.000 Lux bei 12–13 Stunden.",
+      "temperatur": "Tags 22–23 °C, nachts 15–17 °C, ganzjährig gleich (Travaldo). Nachts nicht unter 16 °C, im Sommer möglichst unter 30 °C (Monaco Nature Encyclopedia).",
+      "feuchte": "70–90 %: Monaco Nature Encyclopedia nennt dauerhaft über 70 %, Travaldo mindestens 60 % im Topf und 80 % ohne Substrat; Obergrenze Richtwert, keine geprüfte Quelle.",
+      "wasser": "Ganzjährig gleichmäßig feucht, nie staunass; aufgebunden täglich. Regen-, Osmose- oder demineralisiertes Wasser (Monaco Nature Encyclopedia).",
+      "substrat": "Aufgebunden auf Kork, Rinde oder Baumfarn mit etwas Sphagnum, oder im kleinen Topf, z. B. Sphagnum und Perlite 1:1 (Monaco Nature Encyclopedia, Travaldo).",
+      "duengen": "Orchideendünger mit einem Viertel der Dosis, etwa monatlich (Monaco Nature Encyclopedia) bzw. bei jeder vierten Wassergabe (Travaldo).",
+      "besonderheiten": "Keine Ruhezeit. Selten umtopfen und die Wurzeln dabei möglichst nicht stören (Travaldo)."
+    },
+    "giessen": {
+      "wasser": "weich",
+      "stufe": "feucht",
+      "methode": "sprühen",
+      "kurz": "Gleichmäßig feucht halten, nie staunass; aufgebunden täglich sprühen.",
+      "winter": "Unverändert, keine Ruhezeit."
+    },
+    "quellen": [
+      {
+        "titel": "Jungle Leaves – Lepanthes calodictyon",
+        "url": "https://www.jungle-leaves.de/products/lepanthes-calodictyon"
+      },
+      {
+        "titel": "orchidspecies.com – Lepanthes calodictyon",
+        "url": "https://orchidspecies.com/lepcalodictyon.htm"
+      },
+      {
+        "titel": "Plants of the World Online – Lepanthes calodictyon",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:639955-1"
+      },
+      {
+        "titel": "Monaco Nature Encyclopedia – Lepanthes calodictyon",
+        "url": "https://www.monaconatureencyclopedia.com/lepanthes-calodictyon/?lang=en"
+      },
+      {
+        "titel": "Travaldo – Lepanthes calodictyon care and culture",
+        "url": "https://travaldo.blogspot.com/2018/05/lepanthes-calodictyon-care-and-culture.html"
+      },
+      {
+        "titel": "Schwerter Orchideenzucht – Lepanthes mariposa",
+        "url": "https://shop.schwerter-orchideenzucht.de/product_info.php?products_id=11022"
+      },
+      {
+        "titel": "Hennis Orchideen – Lepanthes",
+        "url": "https://hennis-orchideen.de/en/collections/lepanthes"
+      },
+      {
+        "titel": "Ecuagenera Europe – Lepanthes calodictyon in vitro",
+        "url": "https://www.ecuagenera.de/en/products/lepanthes-calodictyon-op-in-vitro"
+      }
+    ],
+    "angelegt": "2026-12-30"
   }
 ]

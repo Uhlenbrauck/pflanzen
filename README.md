@@ -50,6 +50,10 @@ Der Tab „Merkliste“ sammelt Zubehör, Händler, Veranstaltungen, Internetsei
 
 Im Tab „Wünsche“ stehen über der Liste Ideensammlungen, z. B. „Schwarze Pflanzen“. Eine Sammlung ist eine Übersichtsseite mit Kandidaten, die noch keine Wünsche sind (Kurzbeschreibung, Eckdaten, Quellen). Oben zeigt sie alle Pflanzen und Wünsche mit dem passenden Tag. „Als Wunsch anlegen“ öffnet das Formular „Neue Pflanze“ vorausgefüllt. Die Daten liegen in `ideen.json`.
 
+## Einkaufsliste
+
+Im Tab „Wünsche“ führt „Einkauf: Jungle Leaves“ zu einer Liste zum Abhaken für den Besuch beim Händler. Sie füllt sich selbst: Wünsche mit dem Händler als Herkunft oder im Shop-Link, dazu offene Merklisten-Einträge mit einem Link zum Händler. Zeigt der Link woanders hin oder braucht der Posten einen eigenen Text, hilft das Feld `einkauf` in `merkliste.json` (`haendler`, wahlweise `titel`, `preis`, `hinweis`). Haken speichert nur das jeweilige Gerät. Weitere Händler kommen in `HAENDLER` in `index.html`.
+
 ## Gießübersicht
 
 Der Tab „Gießen“ fasst alle Pflanzen nach Standort zusammen. Die Angaben stehen je Pflanze im Feld `giessen` in `pflanzen.json`:

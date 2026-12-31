@@ -112,6 +112,17 @@ section h2{font-size:1.2rem;margin-bottom:10px}
 .wish .pill{background:var(--wish-soft);color:var(--wish)}
 header .pills{margin-top:10px}
 header .pill{background:rgba(255,255,255,.14);color:#f1efe6;font-size:.8rem;padding:4px 10px}
+/* Einkauf beim Händler */
+.ek-row{display:flex;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+.ek-row label{flex:1;min-width:0;display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:12px;padding:13px 14px;cursor:pointer}
+.ek-row input{width:24px;height:24px;margin:0;accent-color:var(--leaf)}
+.ek-row b{font-weight:600}
+.ek-row:has(:checked){background:var(--leaf-soft)}
+.ek-row:has(:checked) b{text-decoration:line-through}
+.ek-row a{flex:none;display:grid;place-items:center;padding:0 14px;border-left:1px solid var(--line);font-size:.85rem;text-decoration:none}
+.ek-sum{position:sticky;bottom:0;display:flex;gap:22px;align-items:center;background:var(--green);color:#f1efe6;border-radius:12px;padding:11px 14px;margin-top:16px;font-size:.82rem}
+.ek-sum strong{display:block;font-size:1.15rem}
+.ek-sum button{margin-left:auto;min-height:44px;background:none;border:1px solid rgba(255,255,255,.4);border-radius:10px;color:inherit;padding:0 12px;font:600 .82rem Inter,sans-serif;cursor:pointer}
 /* Ideen-Sammlungen (Übersichtsseiten zur Wunschliste) */
 .idee-link{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--wish-soft);color:var(--wish);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-top:12px;text-decoration:none;font-weight:600}
 .idee-link small{font-weight:500;opacity:.8}
@@ -195,7 +206,8 @@ function zeigen(){
   const p = id && daten.find(x => String(x.id) === id);
   if (id === "giessen" || id === "merkliste") tab = id;
   const idee = id.startsWith("ideen-") && ideen.find(i => "ideen-" + i.id === id);
-  p ? detail(p) : idee ? ideeSeite(idee) : ansicht();
+  const h = HAENDLER.find(h => "einkauf-" + h.id === id);
+  p ? detail(p) : h ? einkauf(h) : idee ? ideeSeite(idee) : ansicht();
   window.scrollTo(0,0);
 }
 
@@ -290,6 +302,7 @@ function liste(){
   <main class="wrap">
     <div class="bar"><input class="search" type="search" placeholder="Suchen …" value="${esc(suche)}" aria-label="Suchen">${sortWahl(tab)}</div>
     ${filterWahl(daten.filter(p => p.status === tab))}
+    ${tab === "wunsch" ? HAENDLER.map(h => `<a class="idee-link" href="#einkauf-${h.id}"><span>Einkauf: ${esc(h.name)}</span><small>${einkaufsPosten(h).reduce((n,g) => n + g[1].length, 0)} Posten →</small></a>`).join("") : ""}
     ${tab === "wunsch" ? ideen.map(i => `<a class="idee-link" href="#ideen-${esc(i.id)}"><span>Ideen: ${esc(i.titel)}</span><small>${i.gruppen.reduce((n,g) => n + g.kandidaten.length, 0)} Kandidaten →</small></a>`).join("") : ""}
     <div class="list"></div>
   </main>
@@ -315,6 +328,51 @@ function treffer(){
       ${zusatz(p) ? `<div class="de">${esc(zusatz(p))}</div>` : ""}
       <div class="meta">${[p.standort, p.status==="wunsch" && p.preis].filter(Boolean).map(esc).join(" · ")}</div>${pills(p)}</div>
     </a>`).join("") : `<p class="empty">${daten.some(p=>p.status===tab) ? "Keine Treffer." + (ort || tagF ? " Filter prüfen." : "") : tab==="wunsch" ? "Noch keine Wünsche." : "Noch keine Pflanzen."}</p>`;
+}
+
+// Einkaufsliste je Händler: Wünsche (Herkunft oder Shop-Link) und offene Merkliste (Link); Feld "einkauf" geht vor, z. B. für Ersatz
+const HAENDLER = [{id:"jungle-leaves", name:"Jungle Leaves", host:"jungle-leaves.de", info:"https://www.jungle-leaves.de/en/pages/contact"}];
+const preisZahl = s => { const m = String(s || "").match(/(\d+)(?:,(\d{2}))?\s*€/); return m ? Number(m[1] + "." + (m[2] || "0")) : null; };
+const beiHost = (link, h) => { try { return ("." + new URL(link).hostname).endsWith("." + h.host); } catch(e) { return false; } };
+function einkaufsPosten(h){
+  const pflanzen = daten.filter(p => p.einkauf ? p.einkauf.haendler === h.name : p.status === "wunsch" && ((p.herkunft || "").includes(h.name) || beiHost(p.shop_link, h)))
+    .sort(vergleich("az")).map(p => { const e = p.einkauf || {}; return {key:"p" + p.id, titel:e.titel || titel(p), zusatz:e.hinweis || zusatz(p), preis:e.preis || (p.status === "wunsch" ? p.preis : ""), link:"#" + p.id}; });
+  const zubehoer = merk.filter(m => !m.erledigt && (m.einkauf ? m.einkauf.haendler === h.name : beiHost(m.link, h)))
+    .map(m => { const e = m.einkauf || {}; return {key:"m" + m.id, titel:e.titel || m.titel, zusatz:e.hinweis || "", preis:e.preis || m.preis, link:beiHost(m.link, h) ? m.link : ""}; });
+  return [["Pflanzen", pflanzen], ["Zubehör", zubehoer]];
+}
+function einkauf(h){
+  tab = "wunsch";
+  const gruppen = einkaufsPosten(h), alle = gruppen.flatMap(g => g[1]), key = "einkauf-" + h.id;
+  const euro = n => n.toFixed(2).replace(".", ",") + " €";
+  let an = [];
+  try { an = JSON.parse(localStorage.getItem(key)) || []; } catch(e) {}
+  const zeile = x => `<div class="ek-row"><label><input type="checkbox" data-ek="${esc(x.key)}" ${an.includes(x.key) ? "checked" : ""}>
+      <span><b>${esc(x.titel)}</b>${x.zusatz ? `<div class="de">${esc(x.zusatz)}</div>` : ""}${/^[\d,]+ €$/.test(x.preis || "") ? "" : `<div class="meta">${esc(x.preis)}</div>`}</span>
+      <span>${preisZahl(x.preis) === null ? "" : euro(preisZahl(x.preis))}</span></label>
+      ${x.link ? `<a href="${esc(x.link)}" ${x.link[0] === "#" ? "" : 'target="_blank" rel="noopener"'} aria-label="${esc(x.titel)} ansehen">${x.link[0] === "#" ? "Info" : "Shop ↗"}</a>` : ""}</div>`;
+  app.innerHTML = `
+  <header><div class="wrap" style="padding-bottom:18px">
+    <a class="back" href="#">← Wünsche</a><br>
+    <h1>Einkauf ${esc(h.name)}</h1>
+    <div style="color:#cfe3d4">Aus Wunschliste und Merkliste · <a href="${esc(h.info)}" target="_blank" rel="noopener" style="color:inherit">Öffnungszeiten ↗</a></div>
+  </div></header>
+  <main class="wrap">
+    ${alle.length ? "" : '<p class="empty">Gerade steht hier nichts.</p>'}
+    ${gruppen.filter(g => g[1].length).map(([t, l]) => `<h2 class="ort">${t}<small>${l.length}</small></h2>` + l.map(zeile).join("")).join("")}
+    <p class="hint">Bei mehreren Größen zählt der erste Preis. Die Haken bleiben nur auf diesem Gerät.</p>
+    <div class="ek-sum"><span>Im Korb<strong data-s="korb"></strong></span><span>Noch offen<strong data-s="offen"></strong></span><button>Haken löschen</button></div>
+  </main>`;
+  const felder = [...app.querySelectorAll("[data-ek]")];
+  const rechnen = () => {
+    const summe = wert => euro(alle.filter((x, i) => felder[i].checked === wert).reduce((n, x) => n + (preisZahl(x.preis) || 0), 0));
+    app.querySelector("[data-s=korb]").textContent = summe(true);
+    app.querySelector("[data-s=offen]").textContent = summe(false);
+  };
+  const merken = () => { rechnen(); try { localStorage.setItem(key, JSON.stringify(felder.filter(f => f.checked).map(f => f.dataset.ek))); } catch(e) {} };
+  felder.forEach(f => f.onchange = merken);
+  app.querySelector(".ek-sum button").onclick = () => { felder.forEach(f => f.checked = false); merken(); };
+  rechnen();
 }
 
 // Übersichtsseite einer Ideensammlung (ideen.json): Kandidaten, die noch keine Wünsche sind

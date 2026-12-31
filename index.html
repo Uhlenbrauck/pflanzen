@@ -330,13 +330,13 @@ function treffer(){
     </a>`).join("") : `<p class="empty">${daten.some(p=>p.status===tab) ? "Keine Treffer." + (ort || tagF ? " Filter prüfen." : "") : tab==="wunsch" ? "Noch keine Wünsche." : "Noch keine Pflanzen."}</p>`;
 }
 
-// Einkaufsliste je Händler: Wünsche (Herkunft oder Shop-Link) und offene Merkliste (Link oder Feld "einkauf")
+// Einkaufsliste je Händler: Wünsche (Herkunft oder Shop-Link) und offene Merkliste (Link); Feld "einkauf" geht vor, z. B. für Ersatz
 const HAENDLER = [{id:"jungle-leaves", name:"Jungle Leaves", host:"jungle-leaves.de", info:"https://www.jungle-leaves.de/en/pages/contact"}];
 const preisZahl = s => { const m = String(s || "").match(/(\d+)(?:,(\d{2}))?\s*€/); return m ? Number(m[1] + "." + (m[2] || "0")) : null; };
 const beiHost = (link, h) => { try { return ("." + new URL(link).hostname).endsWith("." + h.host); } catch(e) { return false; } };
 function einkaufsPosten(h){
-  const pflanzen = daten.filter(p => p.status === "wunsch" && ((p.herkunft || "").includes(h.name) || beiHost(p.shop_link, h)))
-    .sort(vergleich("az")).map(p => ({key:"p" + p.id, titel:titel(p), zusatz:zusatz(p), preis:p.preis, link:"#" + p.id}));
+  const pflanzen = daten.filter(p => p.einkauf ? p.einkauf.haendler === h.name : p.status === "wunsch" && ((p.herkunft || "").includes(h.name) || beiHost(p.shop_link, h)))
+    .sort(vergleich("az")).map(p => { const e = p.einkauf || {}; return {key:"p" + p.id, titel:e.titel || titel(p), zusatz:e.hinweis || zusatz(p), preis:e.preis || (p.status === "wunsch" ? p.preis : ""), link:"#" + p.id}; });
   const zubehoer = merk.filter(m => !m.erledigt && (m.einkauf ? m.einkauf.haendler === h.name : beiHost(m.link, h)))
     .map(m => { const e = m.einkauf || {}; return {key:"m" + m.id, titel:e.titel || m.titel, zusatz:e.hinweis || "", preis:e.preis || m.preis, link:beiHost(m.link, h) ? m.link : ""}; });
   return [["Pflanzen", pflanzen], ["Zubehör", zubehoer]];

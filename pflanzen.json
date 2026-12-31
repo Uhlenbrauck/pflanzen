@@ -1554,7 +1554,13 @@
     ],
     "weitere_fotos": [
       "fotos/kallax-terrarium.jpg"
-    ]
+    ],
+    "einkauf": {
+      "haendler": "Jungle Leaves",
+      "titel": "Anoectochilus roxburghii (Rot)",
+      "preis": "19,99 €",
+      "hinweis": "Ersatz für 'Red Dragon' (#38), Zeichnung im Laden vergleichen."
+    }
   },
   {
     "id": 39,

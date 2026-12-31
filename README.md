@@ -52,7 +52,7 @@ Im Tab „Wünsche“ stehen über der Liste Ideensammlungen, z. B. „Schwarze 
 
 ## Einkaufsliste
 
-Im Tab „Wünsche“ führt „Einkauf: Jungle Leaves“ zu einer Liste zum Abhaken für den Besuch beim Händler. Sie füllt sich selbst: Wünsche mit dem Händler als Herkunft oder im Shop-Link, dazu offene Merklisten-Einträge mit einem Link zum Händler. Zeigt der Link woanders hin oder braucht der Posten einen eigenen Text, hilft das Feld `einkauf` in `merkliste.json` (`haendler`, wahlweise `titel`, `preis`, `hinweis`). Haken speichert nur das jeweilige Gerät. Weitere Händler kommen in `HAENDLER` in `index.html`.
+Im Tab „Wünsche“ führt „Einkauf: Jungle Leaves“ zu einer Liste zum Abhaken für den Besuch beim Händler. Sie füllt sich selbst: Wünsche mit dem Händler als Herkunft oder im Shop-Link, dazu offene Merklisten-Einträge mit einem Link zum Händler. Zeigt der Link woanders hin oder braucht der Posten einen eigenen Text, hilft das Feld `einkauf` in `merkliste.json` (`haendler`, wahlweise `titel`, `preis`, `hinweis`). Dasselbe Feld in `pflanzen.json` setzt eine Pflanze im Besitz als Ersatzkauf auf die Liste. Haken speichert nur das jeweilige Gerät. Weitere Händler kommen in `HAENDLER` in `index.html`.
 
 ## Gießübersicht
 
